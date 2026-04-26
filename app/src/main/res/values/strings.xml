@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">I\'m Chinese Version</string>
+    <string name="desc">Force miui.os.Build.IS_INTERNATIONAL_BUILD = false.</string>
+</resources>
